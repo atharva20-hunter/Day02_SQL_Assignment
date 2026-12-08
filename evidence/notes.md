@@ -53,3 +53,24 @@ No outstanding blockers.
 ## 9. Next Steps
 - Verify final project files.
 - Initialize Git and commit the completed work.
+
+
+## 10. Test Evidence
+
+### Test 1: Foreign Key Constraint
+- Test business ID: 9999 (nonexistent)
+- Action: Attempted to insert an observation for this business.
+- Actual result: PostgreSQL rejected the insert with a foreign key constraint violation.
+- Status: PASSED
+
+### Test 2: Multiple Observations
+- Added a second observation for an existing business.
+- Expected observations: 31
+- Expected distinct businesses: 30
+- Status: PASSED (after verifying both counts)
+
+### Test 3: Python Application
+- Executed app.py successfully.
+- All five SQL queries displayed results.
+- Parameterized city search executed successfully.
+- Status: PASSED
